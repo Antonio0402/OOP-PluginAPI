@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: First Testing  Plugin\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-12-09 16:32+0000\n"
+"PO-Revision-Date: 2023-12-09 16:36+0000\n"
+"Last-Translator: \n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.4.2\n"
+"X-Domain: wcpdomain"
+
+#. Author of the plugin
+msgid "Antonio"
+msgstr "Antonio"
+
+#: first-testing-plugin.php:53
+msgid "characters"
+msgstr "ký tự"
+
+#. Name of the plugin
+msgid "First Testing  Plugin"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://antonio.com/"
+msgstr ""
+
+#. Description of the plugin
+msgid "Learn how to create an plugin for the first time."
+msgstr ""
+
+#: first-testing-plugin.php:57
+msgid "minute(s) to read"
+msgstr "phút để đọc"
+
+#: first-testing-plugin.php:49 first-testing-plugin.php:53
+msgid "This post has"
+msgstr "Bài viết này có"
+
+#: first-testing-plugin.php:49
+msgid "words"
+msgstr "từ"
